@@ -1,0 +1,1 @@
+x = xstart + ((xstart - micen.x) * 0.05);
